@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Massage relaxant",
+    "category": "detente",
+    "definition": "Gestes lents et enveloppants pour favoriser la relaxation et relâcher les tensions du quotidien."
+  },
+  {
+    "name": "Massage sensuel",
+    "category": "detente",
+    "definition": "Massage de bien-être sensoriel, lent et délicat, axé sur le ressenti et la détente. Cadre strictement non sexuel, respect de l’intimité et du consentement."
+  },
+  {
+    "name": "Massage profond (Deep Tissue)",
+    "category": "muscles",
+    "definition": "Pressions progressives et mouvements lents ciblant les couches musculaires profondes, selon votre tolérance. Ne doit pas provoquer de douleur intense."
+  },
+  {
+    "name": "Massage sportif",
+    "category": "muscles",
+    "definition": "Manœuvres adaptées aux muscles sollicités par l’activité physique, pour le confort avant ou après l’effort."
+  },
+  {
+    "name": "Massage aux huiles",
+    "category": "detente",
+    "definition": "Glissés fluides avec une huile adaptée à la peau, dans une approche douce ou tonique."
+  },
+  {
+    "name": "Massage suédois",
+    "category": "muscles",
+    "definition": "Effleurages, pétrissages et frictions à pression modulable, visant la détente et le confort musculaire."
+  },
+  {
+    "name": "Massage du dos et de la nuque",
+    "category": "cible",
+    "definition": "Massage centré sur les épaules, le dos et la nuque, particulièrement sollicités par les postures prolongées."
+  },
+  {
+    "name": "Réflexologie plantaire",
+    "category": "cible",
+    "definition": "Pressions manuelles sur différentes zones du pied dans un objectif de relaxation. Ne permet pas de diagnostiquer ou traiter les organes."
+  },
+  {
+    "name": "Massage des pieds",
+    "category": "cible",
+    "definition": "Effleurages et pétrissages doux du pied pour une sensation de repos après une journée debout."
+  },
+  {
+    "name": "Massage crânien",
+    "category": "cible",
+    "definition": "Gestes doux autour du cuir chevelu, des tempes et de la nuque pour une pause relaxante."
+  },
+  {
+    "name": "Massage tonifiant",
+    "category": "muscles",
+    "definition": "Mouvements rythmés et pressions adaptées pour une sensation de dynamisme et de confort."
+  },
+  {
+    "name": "Massage californien",
+    "category": "detente",
+    "definition": "Longs mouvements fluides et enveloppants, à pression généralement douce, pour favoriser le lâcher-prise."
+  },
+  {
+    "name": "Massage balinais",
+    "category": "detente",
+    "definition": "Alternance de pressions, de glissés et de pétrissages, avec une intensité adaptée."
+  },
+  {
+    "name": "Massage thaïlandais",
+    "category": "muscles",
+    "definition": "Approche traditionnelle associant pressions et mobilisations douces, habituellement sur vêtements. À confirmer selon la technique disponible."
+  },
+  {
+    "name": "Massage aux pierres chaudes",
+    "category": "detente",
+    "definition": "Utilisation de pierres chauffées à température contrôlée pour accompagner la détente. Disponibilité et précautions à confirmer."
+  },
+  {
+    "name": "Massage prénatal",
+    "category": "special",
+    "definition": "Massage adapté à la grossesse, avec positionnement et gestes spécifiques. Uniquement après vérification des précautions et de la formation du praticien."
+  },
+  {
+    "name": "Massage personnalisé",
+    "category": "detente",
+    "definition": "Choix des zones, du rythme et de la pression après un échange sur vos préférences."
+  }
+]
